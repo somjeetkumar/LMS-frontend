@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Target the custom class we added to the Sidebar nav */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px; /* Very thin scrollbar */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent; /* Makes the track invisible */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(147, 51, 234, 0.2); /* Subtle purple (matches your brand) */
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(147, 51, 234, 0.5); /* Brightens when user hovers */
+}
+
+/* Firefox Support */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(147, 51, 234, 0.2) transparent;
+}
