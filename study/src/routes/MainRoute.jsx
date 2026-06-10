@@ -18,6 +18,7 @@ import CourseList from '../features/public/pages/CourseList.jsx'
 
 
 import CourseDetails from '../features/public/pages/CourseDetails.jsx'
+import NotFound from '../features/NotFound.jsx'
 
 
 // E:\CODEING\main_project\Online_study_playform\forntend_2.0\study\src\features\public\pages\CourseDetails.jsx
@@ -33,7 +34,8 @@ const router = createBrowserRouter([
         {path:'courses',element:<CourseList/>},
         {path:'courses/:id',element:<CourseDetails/>},
         {path:'ourteam',element:<OutTeam/>},
-        // 
+        {path: "*",element: <NotFound />,},
+        
     ]},
     AdminRoutes,
     StudentRoutes,
